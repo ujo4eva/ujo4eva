@@ -1,26 +1,30 @@
 ```
  ~ $ ./profile.sh
 
- ┌───────────────────────────────────────────┐
- │  ujo4eva — developer                      │
- ├───────────────────────────────────────────┤
- │  OS .......... Omarchy                    │
- │  Shell ....... FISH                       │
- │  WM .......... Hyprland                   │
- │  Editor ...... Zed, Neovim                │
- │                                           │
- │  Languages ... Rust, TypeScript, Java     │
- │  Tools ....... Linux, Emulation, Web      │
- │                                           │
- │  Projects:                                │
- │    chip-8         CHIP-8 emulator         │
- │    toodoo         CLI task tracker        │
- │    lightmap       IoT power tracker       │
- │    score-server   Game score backend      │
- └───────────────────────────────────────────┘
+ ┌─────────────────────────────────────────────────────┐
+ │  Osadebamwen Uwadiae (ujo4eva)                      │
+ │  Backend & platform/infra · live sound & mixing     │
+ ├─────────────────────────────────────────────────────┤
+ │  Site ........ ujo4eva.fyi                          │
+ │  OS .......... Omarchy (Hyprland)                   │
+ │  Shell ....... fish                                 │
+ │  Editor ...... Zed, Neovim                          │
+ │                                                     │
+ │  Stack ....... Rust, Java/Spring, Python, Linux     │
+ │                                                     │
+ │  Projects:                                          │
+ │    blip                    Native Signal client     │
+ │    lightmap                Campus power monitor     │
+ │    patchplan               Live sound handoff tool  │
+ │    omarchy-hotspot         Wi-Fi hotspot plugin     │
+ │    omarchy-space-travel-2  Earbuds bar widget       │
+ │    chip-8                  CHIP-8 emulator          │
+ └─────────────────────────────────────────────────────┘
 
  ~ $ █
 ```
+
+[ujo4eva.fyi](https://ujo4eva.fyi)
 
 <picture>
   <source
@@ -45,4 +49,3 @@
   />
   <img src="./profile/top-langs-dark.svg" alt="Top languages" />
 </picture>
-```
